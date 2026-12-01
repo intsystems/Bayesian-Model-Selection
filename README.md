@@ -24,6 +24,7 @@ We cover the concepts of prior distributions and evidence, the EM algorithm, MCM
 | 9    |  20261110     | Variational EM Algorithm |
 | 10   |  20261122     | Gaussian Processes for Modeling Model Evolution |
 | 11   |  20261124     | Building Adequate Multimodels |
+| 12   |  20261201     | Markov Chain Monte Carlo (MCMC) Methods |
 
 
 ## Home Assignments
